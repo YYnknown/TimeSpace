@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2e6d6"/>
+      <stop offset="100%" stop-color="#f7f1e8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="950" cy="140" r="160" fill="#e4c9b0" opacity="0.6"/>
+  <circle cx="260" cy="660" r="210" fill="#d7b49b" opacity="0.4"/>
+  <text x="80" y="180" font-family="Playfair Display, serif" font-size="92" fill="#1e1a17">Catan</text>
+  <text x="80" y="260" font-family="Manrope, sans-serif" font-size="28" fill="#6b625a">Trade, build, expand.</text>
+</svg>

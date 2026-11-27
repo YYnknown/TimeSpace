@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --ts-ink: #1e1a17;
+        --ts-cream: #f7f1e8;
+        --ts-sand: #eadfce;
+        --ts-accent: #c56b3d;
+        --ts-accent-2: #2f6f73;
+        --ts-shadow: 0 24px 60px rgba(23, 22, 20, 0.18);
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: var(--ts-cream);
+        color: var(--ts-ink);
+    }
+
+    h1, h2, h3, h4, h5, h6, .ts-display {
+        font-family: "Playfair Display", ui-serif, Georgia, serif;
+        letter-spacing: 0.2px;
+    }
+}
+
+@layer components {
+    .ts-card {
+        @apply rounded-3xl border border-[#ecdcc8] bg-white/80 shadow-[var(--ts-shadow)] backdrop-blur;
+    }
+
+    .ts-chip {
+        @apply inline-flex items-center gap-2 rounded-full border border-[#e7d6c1] bg-white/70 px-4 py-2 text-sm font-semibold text-[color:var(--ts-ink)] shadow-sm;
+    }
+
+    .ts-button {
+        @apply inline-flex items-center justify-center rounded-full px-5 py-2.5 text-sm font-semibold transition;
+    }
+
+    .ts-button-primary {
+        @apply inline-flex items-center justify-center rounded-full px-5 py-2.5 text-sm font-semibold transition text-white;
+        background: linear-gradient(135deg, #c56b3d, #e2985f);
+        box-shadow: 0 10px 22px rgba(197, 107, 61, 0.3);
+    }
+
+    .ts-button-secondary {
+        @apply inline-flex items-center justify-center rounded-full px-5 py-2.5 text-sm font-semibold transition border border-[#d7c2a8] bg-white/80 text-[color:var(--ts-ink)];
+    }
+
+}
+
+@layer utilities {
+    .ts-gradient-text {
+        background: linear-gradient(135deg, #c56b3d, #2f6f73);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+
+    .ts-float {
+        animation: ts-float 12s ease-in-out infinite;
+    }
+
+    @keyframes ts-float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-12px); }
+    }
+}
